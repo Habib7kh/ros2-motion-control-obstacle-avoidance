@@ -24,7 +24,7 @@ The first version took the minimum over all 360 beams. Any close reading from th
 | Path | Description |
 |------|-------------|
 | `report/lab-report.pdf` | Full report, including the failed runs and the error log |
-| `reactive_controller.py` | **Not included.** Add your final version here |
+| `reactive_controller.py` | Front-sector controller (not yet evaluated) |
 
 ## Running it
 ```bash
